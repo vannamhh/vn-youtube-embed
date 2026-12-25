@@ -1,12 +1,12 @@
 <?php
 /**
  * Plugin Name: VN YouTube Embed
- * Plugin URI: https://wpmasterynow.com/
- * Description: Tối ưu hiệu suất WordPress bằng cách thay thế iframe YouTube bằng thumbnail tải nhanh, chỉ load video khi người dùng click. Hỗ trợ cache thumbnail và tích hợp UX Builder.
+ * Plugin URI: https://github.com/vannamhh/vn-youtube-embed
+ * Description: Shows a cached thumbnail instead of the YouTube player and loads the video on click. Includes a Flatsome UX Builder element.
  * Version: 1.1.0
- * Author: VN
- * Author URI: https://wpmasterynow.com/
- * License: GPL v2 or later
+ * Author: Hoang Nam
+ * Author URI: https://github.com/vannamhh
+ * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: vn-youtube-embed
  * Domain Path: /languages
